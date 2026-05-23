@@ -1,6 +1,3 @@
-Aqui está um README.md breve, estruturado e direto ao ponto para o seu código.
-
----
 
 # Classificação Binária com Random Forest e Ajuste de Limiar
 
